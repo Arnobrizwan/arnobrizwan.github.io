@@ -25,14 +25,14 @@ h2, .entry, li { break-inside: avoid; }
 <body>
 
 <h1>ARNOB RIZWAN AHMAD</h1>
-<div class="tag">AI / LLM Engineer &bull; Agentic Systems &middot; RAG &amp; Evaluation &middot; Python Backend &middot; Cloud</div>
+<div class="tag">Software &amp; AI Engineer &bull; ERP &amp; Business Systems &middot; Full-Stack Web &amp; Mobile &middot; Applied LLM Tooling</div>
 <div class="contact">Chittagong, Bangladesh &middot; open to Dhaka &amp; remote &bull; arnobrizwan23@gmail.com &bull; +880 1346-072553 &bull; +60 17-726 0362 (WhatsApp) &bull;
 <a href="https://www.linkedin.com/in/arnob-rizwan-033704239">LinkedIn</a> &bull;
 <a href="https://github.com/Arnobrizwan">GitHub</a> &bull;
 <a href="https://arnobrizwan.github.io">Portfolio</a></div>
 
 <h2>Profile</h2>
-<div>AI/LLM engineer and Software Engineering graduate of Universiti Teknologi Malaysia (July 2026), moving into AI from production full-stack and ERP delivery. Build LLM systems with that same operational discipline &mdash; agentic workflows, RAG over FAISS and pgvector, and evaluation harnesses with blinded LLM-judge scoring and execution guardrails, on the FastAPI, PostgreSQL and Kubernetes infrastructure they run on. Certified AMD ROCm Associate. Seeking AI/ML engineering roles where evaluation and reliability matter as much as model choice.</div>
+<div>Software and AI engineer, currently ERP Developer at Hirdaramani Bangladesh, and a Software Engineering graduate of Universiti Teknologi Malaysia (July 2026). I build and run production systems end to end: ERP and business platforms, web and mobile apps, and LLM tooling that is measured with real evaluation. Recent work includes a hospital staff ERP used by about 75 staff, a four-language financing platform in Malaysia, and six merged fixes in the open-source Orca agent IDE. Certified AMD ROCm Associate. Open to software and AI engineering roles, remote or in Dhaka.</div>
 
 <h2>Education</h2>
 <div class="row"><span class="role">Universiti Teknologi Malaysia (UTM) &mdash; Johor Bahru</span><span class="date">Oct 2022 &ndash; July 2026</span></div>
@@ -47,6 +47,15 @@ h2, .entry, li { break-inside: avoid; }
 <li>Build and maintain ERP modules supporting production, inventory and order-management workflows across factory operations.</li>
 <li>Write and tune SQL against large operational datasets; build reports and data integrations between ERP and internal systems.</li>
 <li>Work with operations and IT stakeholders to translate process requirements into shipped features.</li>
+<li>Building the <b>Lab Test Management System</b>: request, approval, lab work, reporting and payment in one flow, with role-based access and reports printed in five languages. ASP.NET Core (Clean Architecture, CQRS, EF Core), Angular and SQL Server, covered by automated tests.</li>
+</ul>
+</div>
+
+<div class="entry">
+<div class="row"><span class="role">Open Source Contributor &mdash; Orca by Stably AI (github.com/stablyai/orca)</span><span class="date">Oct 2026 &ndash; Present</span></div>
+<div class="sub">Open-source agent IDE for running Claude Code, Codex and other coding agents side by side (170k+ GitHub stars)</div>
+<ul class="tight">
+<li>Six fixes merged into the main app: tab keyboard activation, find-bar stepping, terminal split ratio, Draw undo, browser history and the docs. Each one reproduced in the real app, covered by a failing test first, and taken through maintainer and AI code review.</li>
 </ul>
 </div>
 
@@ -60,7 +69,7 @@ h2, .entry, li { break-inside: avoid; }
 </div>
 
 <div class="entry">
-<div class="row"><span class="role">Application Developer (Freelance) &mdash; Moien Delivery &mdash; Luxembourg (Remote)</span><span class="date">Mar 2026 &ndash; Jul 2026</span></div>
+<div class="row"><span class="role">Application Developer (Contract) &mdash; Moien Delivery &mdash; Luxembourg (Remote)</span><span class="date">Mar 2026 &ndash; Jul 2026</span></div>
 <div class="sub">Hybrid logistics platform serving customers, restaurants and drivers &mdash; live on Google Play &amp; Apple App Store</div>
 <ul class="tight">
 <li>Built the Angular web front-end and a cross-platform React Native mobile app on a Nuxt.js backend, delivering features for three distinct user roles.</li>
@@ -81,96 +90,68 @@ h2, .entry, li { break-inside: avoid; }
 
 <div class="entry">
 <div class="row"><span class="role">Freelance &amp; Contract Engineering</span><span class="date">Sep 2024 &ndash; Present</span></div>
-<div class="sub">Concurrent client and programme work delivered alongside study</div>
+<div class="sub">Client, startup and programme work alongside study and full-time employment</div>
 <ul class="tight">
-<li><b>PI STAR</b> (Bangladesh, Sep 2026) &mdash; resolved a total production outage on a Node.js and Express storefront running under Phusion Passenger on cPanel. Every URL returned 503, including static files, so the fault sat in the account and not the app. The process was dying on boot and respawning every two seconds, which held the CloudLinux cage at 100% CPU. I cleared orphaned installs that had exhausted the fork limit, then traced the silent boot failure to a prebuilt <span style="font-family:Consolas,monospace">better-sqlite3</span> binary segfaulting before any JavaScript error could throw, and pinned a self-compiling build to fix it.</li>
-<li><b>FF Gamer BD</b> (Bangladesh, Sep 2026) &mdash; backend integration on a live Laravel 10 and Filament game top-up storefront. Wired in a reseller API as an automated fulfilment provider, then built a payment-gateway integration whose webhook re-verifies every callback against the provider before an order is marked paid. Both came down to the same fault: the checkout path bypassed the storefront's own provider abstraction with hardcoded calls. I audited the product-to-SKU mapping before switching automation on, which caught a duplicate identifier that would have mis-delivered an entire product line.</li>
+<li><b>PI STAR</b> (Bangladesh, Sep 2026) &mdash; brought a fully down Node.js shop back online. Every URL returned 503 because the app crashed on boot every two seconds and held the server at 100% CPU. I cleared orphaned installs that had used up the process limit, then traced the crash to a prebuilt <span style="font-family:Consolas,monospace">better-sqlite3</span> binary and switched to a build compiled on the server.</li>
+<li><b>FF Gamer BD</b> (Bangladesh, Sep 2026) &mdash; on a live Laravel 10 top-up shop, automated order fulfilment through a reseller API and added a payment webhook that re-checks every callback with the provider before an order is marked paid. A product-to-SKU audit first caught a duplicate ID that would have mis-delivered a whole product line.</li>
 <li><b>Framic</b> (remote, Aug 2025 &ndash; Jul 2026, ~10 hrs/week) &mdash; founding backend engineer at an AI storage startup; designed backend services from scratch, owned architecture and core API design, and led AI search and real-time file indexing.</li>
 <li><b>MOMS Mobile Oil Change</b> (USA, Apr &ndash; Jul 2026) &mdash; production Next.js site, live at momsoilchange.com: rebuilt navigation and three product pages, led an SEO overhaul, and ran a site-wide security and dependency audit.</li>
+<li><b>Garowal Express</b> (Dhaka, Oct 2026 &ndash; present) &mdash; founder of a pre-launch courier startup for Facebook sellers and small online shops; landing page and waitlist live.</li>
 <li><b>Headstarter</b> (USA, Sep 2024 &ndash; Mar 2025) &mdash; competitive 6-month software engineering residency; shipped ML and full-stack projects end to end, and cut image size and build time on a Docker-based GitHub Actions pipeline.</li>
 </ul>
 </div>
 
-<h2>Selected Projects</h2><div class="entry">
-<div class="row"><span class="role">Support Welfare Companies &mdash; Worker-Welfare Rating App (Google Play)</span><span class="date">Sep 2026</span></div>
+<h2>Selected Projects</h2>
+<div class="entry">
+<div class="row"><span class="role">ATURRR &mdash; Financing Consultancy Platform &mdash; Malaysia (aturrr.com)</span><span class="date">Sep 2026 &ndash; Present</span></div>
 <ul class="tight">
-<li>Shipped a Flutter Android app, live on Google Play, that lets the public rate employers across five worker-welfare criteria, paired with a React and TypeScript reviewer panel that checks each submission against public evidence before it scores.</li>
-<li>Modelled a submission as a claim to be verified rather than a vote to be counted, and blocked ballot-stuffing with Firestore rules that gate every read and write behind an admin check plus a disposable-email blocklist.</li>
-<li>Built with a collaborator on Firebase (Firestore, Auth, AdMob). Source repo private.</li>
+<li>Built the public site, separate portals for customers, office staff, agents and bankers, and a Flutter customer app (in testing). Customers track their case, book office visits and download invoices and quotes, in four languages.</li>
+<li>React and Vite web app on Firebase (Auth, Firestore, Cloud Functions, Hosting), with age and consent rules enforced server-side across enquiry, intake and agent work.</li>
 </ul>
 </div>
 
 <div class="entry">
-<div class="row"><span class="role">Ambient Ops Triage Workbench &mdash; Data Forensics &amp; Retool Operations Tool</span><span class="date">Sep 2026</span></div>
+<div class="row"><span class="role">KEPZ Medical Centre ERP &mdash; Hospital Staff System &mdash; Chattogram</span><span class="date">Nov 2026 &ndash; Present</span></div>
 <ul class="tight">
-<li>Handed a quarterly quality memo and a replica schema, found the memo's SQL was correct and its answer was not: rows were one per ingestion rather than one per note, a type-2 employee dimension fanned out every join, two different people shared a name and were silently merged by a GROUP BY, and an effective-dated rubric and SLA both changed on the same day, moving the pass rate in opposite directions.</li>
-<li>Showed that 149 apparently open escalations were 43 rows stranded by a rate-limited batch job with no retry.</li>
-<li>Built the keyboard-only triage workbench on Retool over Postgres: commits a decision in three keystrokes, restores selection, filter, sort and scroll across a refresh, and cold-loads in under ten seconds off a materialised view.</li>
-</ul>
-</div>
-
-<div class="entry">
-<div class="row"><span class="role">Relay &mdash; Real-Time Chat, Offline-First (taghyeer-chat-rust.vercel.app)</span><span class="date">Sep 2026</span></div>
-<ul class="tight">
-<li>Built real-time direct and group chat on Next.js and TypeScript with an offline outbox that survives a reload, normalising every wire shape at one network boundary so no component ever sees the raw API.</li>
-<li>Sent messages over REST rather than the socket because the socket ack carried no body to reconcile against, and kept tabs signed in as the same user in sync over BroadcastChannel and navigator.locks.</li>
-<li>Designed for a free-tier backend that sleeps: the landing page starts waking it while you read, and a slow request shows a counter rather than an unexplained spinner. 91 unit tests, clean lint and type check.</li>
+<li>Designed, built and deployed an internal ERP for about 75 hospital staff: attendance, leave, payroll, provident fund, loans, accounts and medical stores, in English and Bangla. Offline entry is stored encrypted in the browser and syncs when back online.</li>
+<li>Runs on a VPS with Docker Compose, PostgreSQL 16 and Caddy; nightly backups, a 5-minute watchdog, upload malware scanning and per-route rate limits.</li>
 </ul>
 </div>
 
 <div class="entry">
 <div class="row"><span class="role">Al-Ibadah &mdash; Bangla Islamic Reference Platform (alibadahfoundation.com)</span><span class="date">Sep 2026</span></div>
 <ul class="tight">
-<li>Shipped a Bangla-first Islamic reference site, live at alibadahfoundation.com: the full Quran with five Bangla translations, three tafsirs and ten reciters, 36,432 hadith across 8 collections, duas, and prayer times and qibla for all 64 districts.</li>
-<li>Built an in-browser question-answering assistant over a hand-written, source-cited corpus &mdash; BM25 plus character-trigram retrieval with a confidence threshold that refuses rather than fabricates, needing no model or API key at runtime.</li>
-<li>React 18, Vite and TypeScript exported to a fully static build with all 141 routes prerendered for SEO, deployed on GitHub Pages with a custom domain and HTTPS.</li>
+<li>Live Bangla-first site: the full Quran with five Bangla translations, three tafsirs and ten reciters, 36,432 hadith across 8 collections, duas, and prayer times for all 64 districts.</li>
+<li>In-browser question-answering assistant over a hand-written, source-cited corpus: BM25 plus character-trigram retrieval with a confidence threshold that refuses rather than invents, with no model or API key at runtime. React 18, Vite and TypeScript; 141 routes prerendered for SEO.</li>
 </ul>
 </div>
 
 <div class="entry">
-<div class="row"><span class="role">School Care App &mdash; 40-School Deployment &mdash; Sylhet, Bangladesh</span><span class="date">Mar 2026</span></div>
+<div class="row"><span class="role">The Collab &mdash; Membership Portal &mdash; Greater Vancouver, Canada (collab.thebrandvault.agency)</span><span class="date">Nov 2026 &ndash; Present</span></div>
 <ul class="tight">
-<li>Delivered a full-stack school management system adopted by 40 schools across Sylhet; in closed testing ahead of Google Play launch.</li>
-<li>Built a React admin dashboard and a React Native app for parents and teachers, with Cloud Functions fanning out role-targeted FCM push notifications by school, role, and class.</li>
+<li>Designed, built and deployed the member website and private admin panel for a business and lifestyle collective: partner directory, event gallery, member login and sponsor guides with files served only to signed-in active members.</li>
+<li>Cloudflare Workers with D1 and private R2 storage.</li>
 </ul>
 </div>
 
 <div class="entry">
-<div class="row"><span class="role">ShopLocalr &mdash; Local Commerce Mobile App &mdash; Malaysia</span><span class="date">Feb 2026</span></div>
+<div class="row"><span class="role">School Care App &mdash; School Management System &mdash; Sylhet, Bangladesh</span><span class="date">Mar 2026</span></div>
 <ul class="tight">
-<li>Shipped a Flutter local-business discovery app with customer, business, and admin roles &mdash; QR deal redemption with checkout PINs, Gemini-backed recommendations, and offline-first Hive caching on a Firebase backend.</li>
+<li>School management system adopted by 40 schools across Sylhet: a React admin dashboard and a React Native app for parents and teachers, with Cloud Functions sending role-targeted push notifications by school, role and class. The mobile app is in closed testing ahead of its Google Play launch.</li>
 </ul>
 </div>
 
 <div class="entry">
 <div class="role">Autonomous ML Agent &mdash; LLM-Planned AutoML Pipeline (GitHub)</div>
 <ul class="tight">
-<li>Built an AutoML system where an LLM planner proposes modeling strategies under a time budget, Optuna tunes XGBoost/LightGBM/scikit-learn models, ensembles are built, and SHAP explains the winner.</li>
-<li>Shipped with model cards, a FastAPI inference service, an automated test suite, and CI/CD publishing to Docker Hub.</li>
+<li>An LLM planner proposes modelling strategies under a time budget, Optuna tunes XGBoost, LightGBM and scikit-learn models, ensembles are built, and SHAP explains the winner. Ships with model cards, a FastAPI inference service, tests and CI/CD to Docker Hub.</li>
 </ul>
 </div>
 
 <div class="entry">
 <div class="role">Self-Improving Prompt Optimization API &mdash; LLM Evals Infrastructure (GitHub)</div>
 <ul class="tight">
-<li>Built CI/CD for prompts: a semver-versioned prompt registry where each improvement cycle runs failure analysis, generates candidates, A/B-evaluates them with a blinded LLM judge, and auto-promotes winners per YAML rules.</li>
-<li>Multi-dimensional scoring across OpenAI and Anthropic providers with FastAPI, Postgres, and Redis.</li>
-</ul>
-</div>
-
-<div class="entry">
-<div class="role">CrisisCohort &mdash; Multi-Agent AI Climate Resilience Platform (GitHub)</div>
-<ul class="tight">
-<li>Architected a climate-resilience platform for smallholder farmers with 10+ specialized AWS Bedrock agents (water optimization, climate migration, grant matching, disease diagnostics) deployed on AWS Lambda.</li>
-<li>Designed an AWS architecture spanning Lambda, Bedrock, DynamoDB, CloudFront, API Gateway, and Cognito, plus an on-chain water-rights trading contract in Solidity.</li>
-</ul>
-</div>
-
-<div class="entry">
-<div class="role">Terminal Coding Agent &mdash; Sandboxed CLI Agent (GitHub)</div>
-<ul class="tight">
-<li>Built a pip-installable CLI coding agent that plans edits via OpenAI/Anthropic, applies them through a diff manager, and executes inside E2B Firecracker microVMs.</li>
-<li>Added guardrails that scan for leaked credentials (AWS, GitHub, Slack) before any edit is applied, covered by an automated test suite.</li>
+<li>CI/CD for prompts: a versioned prompt registry where each cycle analyses failures, generates candidates, A/B-tests them with a blinded LLM judge and promotes winners by YAML rules. FastAPI, Postgres and Redis across OpenAI and Anthropic.</li>
 </ul>
 </div>
 
