@@ -537,9 +537,9 @@ body{font-size:15px}
         <h3>Applied LLM Systems: checked on a real model</h3>
         <div class="hl-stat"><b>8 / 8</b><span>off-topic questions refused on qwen2.5:3b, run locally. 11/15 matched the exact fact (2 declined); all 13 responses cited the gold document, 7 of them as fallback extracts</span></div>
         <p><b>Problem:</b> Fifteen LLM systems were measured with a stand-in model. I needed to know if they still held up with a real model behind them.</p>
-        <p><b>What I did:</b> I ran the RAG and structured-output systems on a local model. Every response cited the gold document (7 were fallback extracts, not the model&rsquo;s own wording), and all 20 tickets gave valid JSON. The run also found a real bug, which I fixed with a test.</p>
-        <p class="hl-stack">Python · Ollama · pytest · 497 tests</p>
-        <div class="w-links"><a href="https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/qwen2.5-3b.md" target="_blank" rel="noopener">Benchmark report ↗</a></div>
+        <p><b>What I did:</b> I ran the RAG and structured-output systems on a local model. Every response cited the gold document (7 were fallback extracts, not the model&rsquo;s own wording), and all 20 tickets gave valid JSON. The run also found a real bug, which I fixed with a test. Then I checked RAG against plain BM25 search on 44 new held-out questions: 27/34 exact facts against 25/34, and 10/10 unanswerable questions refused against 7/10, at a cost of up to 8.7 s per answer.</p>
+        <p class="hl-stack">Python · Ollama · pytest · 503 tests</p>
+        <div class="w-links"><a href="https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/qwen2.5-3b.md" target="_blank" rel="noopener">Benchmark report ↗</a><a href="https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/heldout-qwen2.5-3b.md" target="_blank" rel="noopener">RAG vs BM25 ↗</a></div>
       </article>
       <article class="hl reveal">
         <p class="hl-tag">Q&amp;A assistant · Live site · Bangladesh</p>
@@ -603,10 +603,10 @@ body{font-size:15px}
     <article class="w-card" data-kind="app" id="project-appliedllm">
       <div class="w-frame"><img src="assets/shots/cover-appliedllm.webp" alt="Applied LLM Systems: Open-source LLM systems" width="1920" height="1200" loading="lazy" decoding="async"></div>
       <div class="w-body">
-        <div class="w-top"><span class="w-num">3</span><span class="w-tag">Open-source LLM systems</span><span class="w-status">Live demos · 497 tests</span></div>
+        <div class="w-top"><span class="w-num">3</span><span class="w-tag">Open-source LLM systems</span><span class="w-status">Live demos · 503 tests</span></div>
         <h3>Applied LLM Systems <span class="w-where">🧪 Open source</span></h3>
         <p class="w-what">Fifteen small LLM systems you can try in your browser: retrieval with citations, structured output, evaluation, caching, routing and guardrails. Each one runs offline with no API key.</p>
-        <p class="w-did"><b>My part:</b> I built all fifteen, wrote 497 tests with CI, and benchmarked two pipelines on a local Qwen model.</p>
+        <p class="w-did"><b>My part:</b> I built all fifteen, wrote 503 tests with CI, benchmarked two pipelines on a local Qwen model, and tested RAG against plain BM25 search on held-out questions.</p>
         <div class="w-links"><a href="https://applied-llm-systems.vercel.app" target="_blank" rel="noopener">Live demos ↗</a><a href="https://github.com/Arnobrizwan/applied-llm-systems" target="_blank" rel="noopener">Code on GitHub ↗</a></div>
         <span class="w-host">Open source · runs offline, no API key</span>
       </div>
