@@ -29,7 +29,7 @@
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="preload" as="image" href="assets/arnob-cutout.webp?v=20261210b" fetchpriority="high">
+<link rel="preload" as="image" href="assets/arnob-car.jpg?v=20261210c" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -442,6 +442,13 @@ body{font-size:15px}
 .reveal{transform:translateY(12px);transition:opacity .45s ease,transform .45s ease}
 .reveal.in{transform:none}
 .timeline .tl-item:last-child{padding-bottom:0}
+
+/* 2026-12-10: hero photo frame */
+.stage .disc{left:16%;right:-3%;bottom:1%}
+.stage .photo{position:absolute;left:7%;right:5%;bottom:5%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:10px solid var(--paper);box-shadow:0 0 0 1.5px var(--line),0 40px 70px -30px rgba(28,26,23,.5);z-index:2}
+.stage .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block;transform:scale(1.02);transition:transform .8s cubic-bezier(.16,1,.3,1)}
+.stage:hover .photo img{transform:scale(1.06)}
+@media (max-width:860px){.stage .photo{border-width:7px}}
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
@@ -483,13 +490,12 @@ body{font-size:15px}
       <div class="stage" id="stage">
         <div class="ring" data-depth="8" aria-hidden="true"></div>
         <div class="disc" data-depth="14" aria-hidden="true"></div>
-        <img class="me" data-depth="-10" src="assets/arnob-cutout.webp?v=20261210b" alt="Portrait of Arnob Rizwan Ahmad, software engineer" width="825" height="1024" fetchpriority="high" decoding="async">
+        <div class="photo" data-depth="-6"><img src="assets/arnob-car.jpg?v=20261210c" alt="Arnob Rizwan Ahmad, software engineer" width="800" height="800" fetchpriority="high" decoding="async"></div>
         <div class="say" aria-hidden="true">Hi, I&rsquo;m Arnob 👋</div>
         <a class="badge" data-depth="22" href="#start" aria-label="Contact me">
           <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="circ" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs><text><textPath href="#circ" textLength="230" lengthAdjust="spacing">OPEN TO ROLES ✦ REMOTE OR DHAKA ✦ </textPath></text></svg>
           <span class="core" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg><small>Contact</small></span>
         </a>
-        <div class="chip c1 float" data-depth="26"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z"/><path d="M3 9h18"/></svg></span><span><b>8</b> featured<br>projects</span></div>
       </div>
     </div>
   </div>
