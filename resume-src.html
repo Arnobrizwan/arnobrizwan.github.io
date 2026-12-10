@@ -32,7 +32,7 @@ h2, .entry, li { break-inside: avoid; }
 <a href="https://arnobrizwan.github.io">Portfolio</a></div>
 
 <h2>Profile</h2>
-<div>Software and AI engineer, currently ERP Developer at Hirdaramani Bangladesh, and a final-year Software Engineering student at Universiti Teknologi Malaysia, completing February 2027. I build and run production systems end to end: ERP and business platforms, web and mobile apps, and LLM tooling that is measured with real evaluation. Recent work includes a hospital staff ERP used by about 75 staff, a four-language financing platform in Malaysia, and nine fixes in the open-source Orca agent IDE (two merged pull requests, seven co-authored). Certified AMD ROCm Associate. Open to software and AI engineering roles, remote or in Dhaka.</div>
+<div>Software and AI engineer, currently ERP Developer at Hirdaramani Bangladesh, and a final-year Software Engineering student at Universiti Teknologi Malaysia, completing February 2027. I build and run production systems end to end: ERP and business platforms, web and mobile apps, and LLM tooling that is measured with real evaluation. Recent work includes a hospital staff ERP built for about 75 staff, a four-language financing platform in Malaysia, and nine fixes in the open-source Orca agent IDE (two merged pull requests, seven co-authored). Certified AMD ROCm Associate. Open to software and AI engineering roles, remote or in Dhaka.</div>
 
 <h2>Education</h2>
 <div class="row"><span class="role">Universiti Teknologi Malaysia (UTM) &mdash; Johor Bahru</span><span class="date">Oct 2022 &ndash; Feb 2027</span></div>
@@ -51,14 +51,6 @@ h2, .entry, li { break-inside: avoid; }
 </ul>
 </div>
 
-<div class="entry">
-<div class="row"><span class="role">Open Source Contributor &mdash; Orca by Stably AI (github.com/stablyai/orca)</span><span class="date">Oct 2026 &ndash; Present</span></div>
-<div class="sub">Open-source agent IDE for running Claude Code, Codex and other coding agents side by side (170k+ GitHub stars)</div>
-<ul class="tight">
-<li>Two pull requests merged (File Explorer undo, keyboard-shortcut docs), and seven more fixes landed on main by the maintainer with me credited as co-author: tab keyboard activation, find-bar stepping, terminal split ratio, Draw undo, browser history, folder links and Windows Alt+Arrow.</li>
-<li>Each fix reproduced in the real app and sent with a test where the bug allowed one.</li>
-</ul>
-</div>
 
 <div class="entry">
 <div class="row"><span class="role">Agentic AI Engineer &mdash; BLOOMTECH, Inc. &mdash; Remote (Part-time)</span><span class="date">Aug 2026 &ndash; Oct 2026</span></div>
@@ -95,14 +87,31 @@ h2, .entry, li { break-inside: avoid; }
 <ul class="tight">
 <li><b>PI STAR</b> (Bangladesh, Sep 2026) &mdash; brought a fully down Node.js shop back online. Every URL returned 503 because the app crashed on boot every two seconds and held the server at 100% CPU. I cleared orphaned installs that had used up the process limit, then traced the crash to a prebuilt <span style="font-family:Consolas,monospace">better-sqlite3</span> binary and switched to a build compiled on the server.</li>
 <li><b>FF Gamer BD</b> (Bangladesh, Sep 2026) &mdash; on a live Laravel 10 top-up shop, automated order fulfilment through a reseller API and added a payment webhook that re-checks every callback with the provider before an order is marked paid. A product-to-SKU audit first caught a duplicate ID that would have mis-delivered a whole product line.</li>
-<li><b>Framic</b> (remote, Aug 2025 &ndash; Jul 2026, ~10 hrs/week) &mdash; founding backend engineer at an AI storage startup; designed backend services from scratch, owned architecture and core API design, and led AI search and real-time file indexing.</li>
+<li><b>Framic</b> (remote, Aug 2025 &ndash; Jul 2026, ~10 hrs/week) &mdash; founding backend engineer at an AI storage startup; built backend services and core APIs, and worked on AI search and real-time file indexing.</li>
 <li><b>MOMS Mobile Oil Change</b> (USA, Apr &ndash; Jul 2026) &mdash; production Next.js site, live at momsoilchange.com: rebuilt navigation and three product pages, led an SEO overhaul, and ran a site-wide security and dependency audit.</li>
 <li><b>Garowal Express</b> (Dhaka, Oct 2026 &ndash; present) &mdash; founder of a pre-launch courier startup for Facebook sellers and small online shops; landing page and waitlist live.</li>
 <li><b>Headstarter</b> (USA, Sep 2024 &ndash; Mar 2025) &mdash; competitive 6-month software engineering residency; shipped ML and full-stack projects end to end, and cut image size and build time on a Docker-based GitHub Actions pipeline.</li>
 </ul>
 </div>
 
+<h2>Open Source</h2>
+<div class="entry">
+<div class="row"><span class="role">Orca by Stably AI &mdash; open-source agent IDE (<a href="https://github.com/stablyai/orca">github.com/stablyai/orca</a>)</span><span class="date">Oct 2026 &ndash; Dec 2026</span></div>
+<ul class="tight">
+<li>Two authored pull requests merged: a File Explorer undo fix and keyboard-shortcut docs.</li>
+<li>Credited co-author on seven fixes the maintainer landed on main: tab keyboard activation, find-bar stepping, terminal split ratio, Draw undo, browser history, folder links and Windows Alt+Arrow (<a href="https://github.com/search?q=repo%3Astablyai%2Forca+Arnobrizwan&amp;type=commits">commits</a>).</li>
+</ul>
+</div>
+
 <h2>Selected Projects</h2>
+<div class="entry">
+<div class="row"><span class="role">Applied LLM Systems &mdash; open source (<a href="https://github.com/Arnobrizwan/applied-llm-systems">GitHub</a>)</span><span class="date">2026</span></div>
+<ul class="tight">
+<li>Fifteen small LLM systems (RAG, structured output, evals, guardrails, routing, agents) with 497 tests and CI on Python 3.10, 3.11 and 3.13; runs offline with no paid API.</li>
+<li>Real-model run on qwen2.5:3b (<a href="https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/qwen2.5-3b.md">benchmark</a>): 11/15 exact gold fact, 13/13 answered cited the gold document, 8/8 off-topic refused. The run exposed a refusal-handling bug, which I fixed with a regression test.</li>
+</ul>
+</div>
+
 <div class="entry">
 <div class="row"><span class="role">ATURRR &mdash; Financing Consultancy Platform &mdash; Malaysia (aturrr.com)</span><span class="date">Sep 2026 &ndash; Present</span></div>
 <ul class="tight">
@@ -114,7 +123,7 @@ h2, .entry, li { break-inside: avoid; }
 <div class="entry">
 <div class="row"><span class="role">KEPZ Medical Centre ERP &mdash; Hospital Staff System &mdash; Chattogram</span><span class="date">Nov 2026 &ndash; Present</span></div>
 <ul class="tight">
-<li>Sole engineer: designed, built and deployed an ERP for about 75 hospital staff (public demo: demo.kepzmedical.systems): attendance, leave, payroll, provident fund, loans, accounts and medical stores, in English and Bangla. Offline entry is stored encrypted in the browser and syncs when back online.</li>
+<li>Sole engineer: designed, built and deployed an ERP for about 75 hospital staff (<a href="https://demo.kepzmedical.systems/login">public demo</a>): attendance, leave, payroll, provident fund, loans, accounts and medical stores, in English and Bangla. Offline entry is stored encrypted in the browser and syncs when back online.</li>
 <li>Runs on a VPS with Docker Compose, PostgreSQL 16 and Caddy; nightly backups, a 5-minute watchdog, upload malware scanning and per-route rate limits.</li>
 </ul>
 </div>
@@ -143,26 +152,18 @@ h2, .entry, li { break-inside: avoid; }
 </div>
 
 <div class="entry">
-<div class="role">Autonomous ML Agent &mdash; LLM-Planned AutoML Pipeline (GitHub)</div>
+<div class="role">Autonomous ML Agent &mdash; AutoML prototype (<a href="https://github.com/Arnobrizwan/Autonomous-ML-Agent">GitHub</a>)</div>
 <ul class="tight">
-<li>An LLM planner proposes modelling strategies under a time budget, Optuna tunes XGBoost, LightGBM and scikit-learn models, ensembles are built, and SHAP explains the winner. Ships with model cards, a FastAPI inference service, tests and CI/CD to Docker Hub.</li>
-</ul>
-</div>
-
-<div class="entry">
-<div class="role">Self-Improving Prompt Optimization API &mdash; LLM Evals Infrastructure (GitHub)</div>
-<ul class="tight">
-<li>CI/CD for prompts: a versioned prompt registry where each cycle analyses failures, generates candidates, A/B-tests them with a blinded LLM judge and promotes winners by YAML rules. FastAPI, Postgres and Redis across OpenAI and Anthropic.</li>
+<li>An LLM planner proposes modelling strategies under a time budget, Optuna tunes XGBoost, LightGBM and scikit-learn models, ensembles are built, and SHAP explains the winner. Prototype with model cards, a FastAPI inference service, tests and CI.</li>
 </ul>
 </div>
 
 <h2>Technical Skills</h2>
 <div class="skill"><b>ML / AI:</b> PyTorch, scikit-learn, XGBoost, LightGBM, Optuna, SHAP; LLM agents, RAG (FAISS, pgvector), LLM evaluation &amp; blinded judges, prompt engineering, AWS Bedrock, Gemini</div>
-<div class="skill"><b>GPU / ROCm:</b> AMD ROCm stack and HIP programming model (ROCm Certified Associate, 2026)</div>
-<div class="skill"><b>Languages:</b> Python, SQL, TypeScript, JavaScript, C#, Java, PHP, Dart</div>
-<div class="skill"><b>Backend:</b> FastAPI, Django + DRF, Node.js, Express, NestJS, ASP.NET Core, Laravel, Celery, REST APIs, WebSockets</div>
+<div class="skill"><b>Languages:</b> Python, C#, TypeScript, JavaScript, SQL, Dart, PHP</div>
+<div class="skill"><b>Backend:</b> ASP.NET Core, FastAPI, Node.js, Express, Laravel, REST APIs, WebSockets</div>
 <div class="skill"><b>Frontend &amp; Mobile:</b> React, Next.js, Angular, React Native, Flutter</div>
-<div class="skill"><b>Cloud &amp; Data:</b> AWS, Microsoft Azure, GCP, Docker, Kubernetes, Linux, CI/CD (GitHub Actions, Jenkins); PostgreSQL, MySQL, SQL Server, MongoDB, Redis, Retool, ERP modules and SQL tuning on large operational datasets</div>
+<div class="skill"><b>Cloud &amp; Data:</b> Docker, Linux, GitHub Actions, Firebase, Cloudflare, AWS; SQL Server, PostgreSQL, MySQL, Redis</div>
 
 <h2>Certifications</h2>
 <ul class="tight">
