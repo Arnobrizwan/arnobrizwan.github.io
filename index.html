@@ -462,7 +462,7 @@ main,.foot{position:relative;z-index:1}
     <div class="reveal">
       <p class="eyebrow">About me</p>
       <h2 class="h2">Build it, ship it, <em>keep it running.</em></h2>
-      <p class="body">I studied Software Engineering at Universiti Teknologi Malaysia and made the Dean’s List four times. Now I live and work in Chittagong. Most of my clients are small businesses. I make their website and the admin panel they run it from, and sometimes a mobile app or an AI tool too. I don&rsquo;t disappear after launch. If something breaks or they want a change, they message me and I fix it.</p>
+      <p class="body">I’m in my final year of Software Engineering at Universiti Teknologi Malaysia, finishing in February 2027, and I’ve made the Dean’s List four times. Now I live and work in Chittagong. Most of my clients are small businesses. I make their website and the admin panel they run it from, and sometimes a mobile app or an AI tool too. I don&rsquo;t disappear after launch. If something breaks or they want a change, they message me and I fix it.</p>
       <div class="facts">
         <div class="fact"><b>Based in</b><span>Chittagong, Bangladesh</span></div>
         <div class="fact"><b>Works</b><span>Remote, any time zone</span></div>
@@ -484,9 +484,9 @@ main,.foot{position:relative;z-index:1}
       <article class="hl reveal">
         <p class="hl-tag">Applied AI · Open source · Tested on a real model</p>
         <h3>Applied LLM Systems: checked on a real model</h3>
-        <div class="hl-stat"><b>15 / 15</b><span>answers cited the right source on qwen2.5:3b, run locally</span></div>
+        <div class="hl-stat"><b>8 / 8</b><span>off-topic questions refused on qwen2.5:3b, run locally; 73% of answers had the exact fact</span></div>
         <p><b>Problem:</b> Fifteen LLM systems were measured with a stand-in model. I needed to know if they still held up with a real model behind them.</p>
-        <p><b>What I did:</b> I ran the RAG and structured-output systems on a local model. All 8 off-topic questions were refused and all 20 tickets gave valid JSON. The run also found a real bug, which I fixed with a test.</p>
+        <p><b>What I did:</b> I ran the RAG and structured-output systems on a local model. Every answer it gave cited the right source, and all 20 tickets gave valid JSON. The run also found a real bug, which I fixed with a test.</p>
         <p class="hl-stack">Python · Ollama · pytest · 497 tests</p>
         <div class="w-links"><a href="https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/qwen2.5-3b.md" target="_blank" rel="noopener">Benchmark report ↗</a></div>
       </article>
@@ -502,9 +502,9 @@ main,.foot{position:relative;z-index:1}
       <article class="hl reveal">
         <p class="hl-tag">Open source · Orca by Stably AI</p>
         <h3>Bug fixes in a 170k-star app</h3>
-        <div class="hl-stat"><b>9 fixes</b><span>in the main app: 2 merged pull requests and 7 co-authored</span></div>
+        <div class="hl-stat"><b>2 + 7</b><span>my pull requests merged, plus 7 fixes on main that credit me as co-author</span></div>
         <p><b>Problem:</b> Orca is an open-source app for running AI coding agents. Small bugs there reach a lot of developers.</p>
-        <p><b>What I did:</b> For each bug I reproduced it in the real app, wrote a test that fails, fixed it, and took it through review with the maintainers. The fixes cover tabs, find, terminal splits, Draw undo, browser history and the docs.</p>
+        <p><b>What I did:</b> I reproduced each bug in the real app and sent a fix with a test where the bug allowed one. Two of my pull requests were merged. For seven more, the maintainer landed the fix on the main branch and credited me as co-author. They cover tabs, find, terminal splits, Draw undo, browser history and the docs.</p>
         <p class="hl-stack">TypeScript · React · Electron · Vitest</p>
         <div class="w-links"><a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3AArnobrizwan" target="_blank" rel="noopener">My pull requests ↗</a> <a href="https://github.com/search?q=repo%3Astablyai%2Forca+Arnobrizwan&amp;type=commits" target="_blank" rel="noopener">Co-authored commits ↗</a></div>
       </article>
@@ -547,11 +547,12 @@ main,.foot{position:relative;z-index:1}
     <article class="w-card" data-kind="app" id="project-kepz-medical-erp">
       <div class="w-frame"><img src="assets/shots/cover-kepz-erp.webp" alt="KEPZ Medical Centre ERP: Bangla staff sign-in screen" width="1920" height="1200" loading="lazy" decoding="async"></div>
       <div class="w-body">
-        <div class="w-top"><span class="w-num">02</span><span class="w-tag">Hospital staff ERP</span><span class="w-status">Internal project</span></div>
+        <div class="w-top"><span class="w-num">02</span><span class="w-tag">Hospital staff ERP</span><span class="w-status">Live · public demo</span></div>
         <h3>KEPZ Medical Centre ERP <span class="w-where">Chattogram, Bangladesh</span></h3>
         <p class="w-what">An internal hospital ERP for staff records, attendance, leave, payroll, accounts and medical stores. Staff use it in English or Bangla.</p>
         <p class="w-did"><b>My part:</b> I designed, built and deployed the entire ERP.</p>
-        <span class="w-host">Internal hospital system · no public link</span>
+        <div class="w-links"><a href="https://demo.kepzmedical.systems/login" target="_blank" rel="noopener">Try the demo ↗</a></div>
+        <span class="w-host">Demo uses sample data · live staff system at kepzmedical.systems</span>
       </div>
     </article>
     <article class="w-card" data-kind="app" id="project-ltms">
@@ -823,7 +824,7 @@ main,.foot{position:relative;z-index:1}
         <div class="w-top"><span class="w-num">27</span><span class="w-tag">Local deals app</span><span class="w-status">On the App Store</span></div>
         <h3>ShopLocalr <span class="w-where">📱 App Store · US, Malaysia &amp; UK</span></h3>
         <p class="w-what">An app for finding local shops and deals. People collect rewards, leave reviews and message shops.</p>
-        <p class="w-did"><b>My part:</b> I built the server behind the app and upgraded it without losing a single user.</p>
+        <p class="w-did"><b>My part:</b> I built the server behind the app and handled its upgrades.</p>
         <div class="w-links"><a href="https://apps.apple.com/us/app/shoplocalr/id6818222586" target="_blank" rel="noopener">App Store ↗</a></div>
         <span class="w-host">App Store · Android in testing</span>
       </div>
@@ -903,7 +904,7 @@ main,.foot{position:relative;z-index:1}
       <li class="tl-item reveal">
         <span class="tl-dot now" aria-hidden="true"></span>
         <div class="tl-when">Oct 2026 – Present<small>Open source · Remote</small></div>
-        <div class="tl-main"><h3>Open Source Contributor</h3><p class="tl-co">Orca by Stably AI <span>· Open source</span></p><p>I find and fix bugs in Orca, an open-source app for running AI coding agents. Each fix comes with tests and goes through code review. Nine are now in the main app: two as my own pull requests, and seven landed by the maintainer with me credited as co-author.</p></div>
+        <div class="tl-main"><h3>Open Source Contributor</h3><p class="tl-co">Orca by Stably AI <span>· Open source</span></p><p>I find and fix bugs in Orca, an open-source app for running AI coding agents. Each fix comes with tests and goes through code review. Two of my pull requests are merged, and the maintainer landed seven more fixes on the main branch with me credited as co-author.</p></div>
       </li>
       <li class="tl-item reveal">
         <span class="tl-dot now" aria-hidden="true"></span>
@@ -941,7 +942,7 @@ main,.foot{position:relative;z-index:1}
       <div class="cv-main reveal">
         <p class="eyebrow">Education</p>
         <h3>Bachelor of Software Engineering, <em>Universiti Teknologi Malaysia</em></h3>
-        <p style="color:#D8D1C5">Johor Bahru, Malaysia</p>
+        <p style="color:#D8D1C5">Johor Bahru, Malaysia · final year, completing February 2027</p>
         <div class="gpa">
           <div class="gauge" id="gauge"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="bg" cx="60" cy="60" r="50"/><circle class="fg" cx="60" cy="60" r="50"/></svg><b>4×</b><small>DEAN’S LIST</small></div>
           <div class="gpa-txt"><b>Dean’s List, four times</b><span>Faculty of Computing, UTM</span></div>
