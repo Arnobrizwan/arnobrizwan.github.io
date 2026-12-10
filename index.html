@@ -394,6 +394,55 @@ main,.foot{position:relative;z-index:1}
   *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
   html{scroll-behavior:auto}
 }
+
+/* 2026-12-10: lighter education card, calmer type scale */
+body{font-size:15px}
+.intro,.about p.body{font-size:16px}
+.h2{font-size:clamp(28px,3.8vw,46px)}
+.hero h1{font-size:clamp(40px,5.4vw,78px)}
+.quote{font-size:clamp(20px,2.1vw,28px)}
+.marq span{font-size:18px}
+.ph-name{font-size:clamp(22px,2.4vw,32px)}
+.w-card h3{font-size:22px}
+.w-what{font-size:15px}
+.w-did{font-size:14px}
+.hl-tag{font-size:10.5px;letter-spacing:.06em}
+.hl h3{font-size:21px}
+.hl-stat b{font-size:24px}
+.hl-stat span{font-size:13.5px}
+.hl p{font-size:14.5px}
+.hl-stack{font-size:13px!important}
+.svc h3{font-size:20px}
+.process h3{font-size:18px}
+.tl-main h3{font-size:20px}
+.more-builds summary{font-size:20px}
+.foot-h{font-size:clamp(22px,2.5vw,32px)}
+.eyebrow{letter-spacing:.16em}
+.cv-main{background:var(--sand);color:var(--ink)}
+.cv-main::after{opacity:.16}
+.cv-main .eyebrow{color:var(--muted)}
+.cv-main h3{font-size:clamp(24px,2.7vw,34px);line-height:1.12}
+.cv-main h3 em{color:var(--terra-d)}
+.cv-sub{color:var(--ink2)}
+.gauge .bg{stroke:rgba(28,26,23,.12)}
+.gauge .fg{stroke:var(--terra)}
+.gauge b{font-size:28px;inset:0 0 16px 0}
+.gauge small{bottom:36px;font-size:8.5px;letter-spacing:.06em;color:var(--muted)}
+.gpa-txt span{color:var(--muted)}
+.cv-main .btn-line{border-color:var(--ink);color:var(--ink)}
+.cv-main .btn-line:hover{background:var(--ink);color:var(--paper)}
+@media(max-width:640px){
+  body{font-size:14.5px}
+  .h2{font-size:28px}
+  .hero h1{font-size:40px}
+  .w-card h3{font-size:20px}
+  .w-what,.hl p{font-size:14px}
+  .hl h3{font-size:19px}
+  .hl-stat b{font-size:22px}
+  .cv-main h3{font-size:23px}
+  .tl-main h3,.svc h3{font-size:18px}
+}
+
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
@@ -695,7 +744,7 @@ main,.foot{position:relative;z-index:1}
       <div class="cv-main reveal">
         <p class="eyebrow">Education</p>
         <h3>Bachelor of Computer Science (Software Engineering) with Honours, <em>Universiti Teknologi Malaysia</em></h3>
-        <p style="color:#D8D1C5">Johor Bahru, Malaysia · final year, completing February 2027</p>
+        <p class="cv-sub">Johor Bahru, Malaysia · final year, completing February 2027</p>
         <div class="gpa">
           <div class="gauge" id="gauge"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="bg" cx="60" cy="60" r="50"/><circle class="fg" cx="60" cy="60" r="50"/></svg><b>4×</b><small>DEAN’S LIST</small></div>
           <div class="gpa-txt"><b>Dean’s List, four times</b><span>Faculty of Computing, UTM</span></div>
