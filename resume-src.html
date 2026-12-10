@@ -104,7 +104,7 @@ p { margin: 0; }
 <div class="row"><span class="role">Applied LLM Systems <span class="org">&middot; open source</span></span><span class="date"><a href="https://github.com/Arnobrizwan/applied-llm-systems">GitHub</a></span></div>
 <ul>
 <li>Fifteen small LLM systems (RAG, structured output, evals, guardrails, routing, agents) with 503 tests and CI; runs offline with no paid API.</li>
-<li>Tested two pipelines on a local qwen2.5:3b model (<a href="https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/qwen2.5-3b.md">benchmark</a>): 11/15 exact facts, 13/13 answers cited the right document (7 as fallback extracts), 8/8 off-topic questions refused. The run exposed a refusal bug, which I fixed with a regression test. Compared RAG with plain BM25 search on 44 held-out questions (<a href="https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/heldout-qwen2.5-3b.md">report</a>): 27/34 vs 25/34 exact facts, 10/10 vs 7/10 unanswerable refused, at up to 8.7 s per answer.</li>
+<li>Tested two pipelines on a local qwen2.5:3b model (<a href="https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/qwen2.5-3b.md">benchmark</a>): 11/15 exact facts, 13/13 answers cited the right document (7 as fallback extracts), 8/8 off-topic questions refused. The run exposed a refusal bug, which I fixed with a regression test. Compared RAG with plain BM25 search on 44 held-out questions (<a href="https://github.com/Arnobrizwan/applied-llm-systems/blob/main/docs/benchmarks/heldout-qwen2.5-3b.md">report</a>): 27/34 vs 25/34 exact facts, 10/10 vs 7/10 unanswerable refused, p95 latency 8.7 s vs 0.4 ms.</li>
 </ul>
 </div>
 
